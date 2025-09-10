@@ -1,0 +1,87 @@
+body {
+    font-family:Arial, Helveica, sans-serief;
+    margin: 0;
+    back: blue
+}
+
+header {
+    background-color: black;
+    color: #1bdd6c;
+    padding: 20px;
+    text-align: center;
+}
+
+header p{
+    margin-top: 5px;
+    font-size: 14px;
+    color: #e91616;
+}
+
+section{
+    max-width: 800px;
+    margin: 1opx auto;
+    background: yellow;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px white(0, 0, 0, 0.294);
+}
+
+.menu {
+    text-align: center;
+    background-color: aqua; 
+    padding: 10px 0;
+}
+
+.menu .tab{  
+display: inline-block;
+padding: 10px 20px; 
+background-color: #e91616;
+color: blue;
+text-decoration: none;
+border-radius: 5px;
+margin: 0 5px;
+}
+.menu .but{
+    display: inline-block;
+    padding: 10px 20px;
+    background: #b9dd1b;
+    color: #1636e9;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+footer{
+text-align: center;
+padding: 15px;
+background: #f3f0f0;
+color: #e91616;
+margin-top: 20px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-top: 10px;
+    font-weight: bold;
+}
+select,
+input,
+button, 
+textarea{
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid firebrick;
+}
+
+button{
+    background: #1bdd6c;
+    color: aqua;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
